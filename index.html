@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil Pessoal</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Material Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-user"></i>
+                MeuPerfil
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#apresentacao"><i class="fas fa-home"></i>Início</a></li>
+                    <li><a href="#habilidades"><i class="fas fa-code"></i>Habilidades</a></li>
+                    <li><a href="#contato"><i class="fas fa-envelope"></i>Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="apresentacao">
+            <div class="container apresentacao-container">
+                <div>
+                    <img src="profile-green.png" alt="Foto de Perfil" class="foto-perfil">
+                </div>
+                <div>
+                    <h1>Olá, eu sou Estudante TADS</h1>
+                    <p>Desenvolvedor Front-end com experiência em criar interfaces web responsivas e acessíveis. Sou
+                        apaixonado por tecnologia e estou sempre aprendendo novas habilidades.</p>
+                    <p>Formado em Análise e Desenvolvimento de Sistemas, tenho 3 anos de experiência no mercado de
+                        trabalho.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <div class="container">
+                <h2>Minhas Habilidades</h2>
+                <div class="habilidades-container">
+                    <div class="habilidade">
+                        <div class="icone-habilidade">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>HTML/CSS</h3>
+                        <p>Criação de páginas web semânticas e responsivas com foco na experiência do usuário.</p>
+                    </div>
+                    <div class="habilidade">
+                        <div class="icone-habilidade">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Desenvolvimento de aplicações interativas com React, Vue e JavaScript vanilla.</p>
+                    </div>
+                    <div class="habilidade">
+                        <div class="icone-habilidade">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3>UI/UX Design</h3>
+                        <p>Criação de interfaces intuitivas e agradáveis com foco na experiência do usuário.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container contato-container">
+                <h2>Entre em Contato</h2>
+                <form id="form-contato">
+                    <div class="form-group">
+                        <label for="nome">
+                                <i class="fas fa-user"></i>
+                                Nome:
+                        </label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">
+                            <i class="fas fa-envelope"></i>
+                                Email:
+                        </label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="assunto">
+                            <i class="fas fa-tag"></i>
+                            Assunto:
+                        </label>
+                        <input type="text" id="assunto" name="assunto">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">
+                            <i class="fas fa-comment"></i>
+                            Mensagem:
+                        </label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit">
+                        <i class="fas fa-paper-plane"></i>
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2025 Estudante TADS. Todos os direitos reservados.</p>
+            <div class="redes-sociais">
+                <a href="#" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Validação simples do formulário
+        document.getElementById('form-contato').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const nome = document.getElementById('nome').value;
+            const email = document.getElementById('email').value;
+            const mensagem = document.getElementById('mensagem').value;
+
+            if (nome && email && mensagem) {
+                alert('Mensagem enviada com sucesso! Em breve entrarei em contato.');
+                this.reset();
+            } else {
+                alert('Por favor, preencha todos os campos obrigatórios.');
+            }
+        });
+    </script>
+</body>
+
+</html>

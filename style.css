@@ -1,0 +1,326 @@
+/* ...existing code... */
+
+/* REMOVIDOS OS SELETORES NÃO UTILIZADOS:
+   .logo .material-icons
+   nav a .material-icons
+   label .material-icons
+   button .material-icons
+*/
+
+/* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+section {
+    padding: 3rem 0;
+}
+
+h1,
+h2,
+h3 {
+    margin-bottom: 1rem;
+    color: #2c3e50;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Header - usando Flexbox */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin-left: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+/* Seção de Apresentação - usando Grid */
+#apresentacao {
+    background-color: #ecf0f1;
+}
+
+.apresentacao-container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.apresentacao-container > div:first-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.foto-perfil {
+    /* width: 100%; */
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Seção de Habilidades - usando Grid */
+#habilidades {
+    background-color: white;
+}
+
+.habilidades-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.habilidade {
+    background-color: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.habilidade:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.icone-habilidade i {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    color: #3498db;
+}
+
+nav a i {
+    margin-right: 5px;
+    font-size: 1.2rem;
+}
+
+label i {
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+button i {
+    margin-right: 8px;
+}
+
+.redes-sociais a i {
+    font-size: 1.8rem;
+}
+
+/* Seção de Contato - usando Flexbox */
+#contato {
+    background-color: #ecf0f1;
+}
+
+.contato-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+
+input,
+textarea {
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    width: 200px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Footer - usando Flexbox */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.redes-sociais a {
+    color: white;
+    font-size: 1.8rem;
+    transition: color 0.3s;
+    display: flex;
+}
+
+.redes-sociais a:hover {
+    color: #3498db;
+}
+
+/* Media Queries para Responsividade */
+
+/* Tablet */
+@media (max-width: 768px) {
+    .apresentacao-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .habilidades-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .foto-perfil {
+        max-width: 250px;
+        margin: 0 auto;
+    }
+}
+
+/* Celular */
+@media (max-width: 480px) {
+    .header-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    nav li {
+        margin-left: 0;
+    }
+
+    .habilidades-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 2rem 0;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    .icone-habilidade {
+        font-size: 2.8rem;
+    }
+}
+/* ...existing code... */
